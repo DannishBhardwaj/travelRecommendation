@@ -1,0 +1,193 @@
+body {
+    min-height: 100vh; 
+    margin: 0;
+    background-color: #272525;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+              url('cityh.jpg');
+    background-size: cover;
+    background-position: center;
+
+}
+#city {
+    width: 100%;
+    height: 100%;
+}
+#air {
+    opacity: 0.4;
+}
+#intro {
+    font-size: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:rgb(255, 238, 0);
+    padding: 70px;
+    padding-bottom: 5px;
+    width: 80px;
+    margin-right: auto;
+}
+#desc {
+    color:rgb(251, 192, 0);
+    padding: 40px;
+    padding-top: 5px;
+    margin-right: auto;
+}
+#navbar {
+    background: radial-gradient(circle, #ffea00 0%, #fe9400 100%);
+    height: 5%;
+    font-style: italic;
+    font-weight: 1000;
+    color: #333333;
+    display: flex;
+    align-items: center;
+}
+#air {
+    width: 5%;
+    height: 100%;
+}
+#container {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    padding-left: 300px;
+    padding-right: 50px;
+}
+#container a {
+    padding-left: 40px;
+    padding-right: 40px;
+}
+#placeSearch {
+    width: 180px;
+    border: none;
+    background-color: #272525;
+    padding-left: 20px;
+    padding-right: 50px;
+    color: #ffea00;
+}
+input::placeholder {
+    color: #ffea00;
+    opacity: 0.8;
+    border: #272525;
+}
+input:focus {
+    outline: none;
+}
+#searchbar {
+    background-color: #272525;
+    border-radius: 5px;
+    width: 380px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+}
+.navbtn {
+    display: flex;
+    border: 1px solid #272525; 
+    border-radius: 7px;
+    margin: 5px;
+    padding: 5px;
+    padding-left: 7px;
+    padding-right: 7px;
+    font-weight: 600;          
+    font-size: small;
+    color: #272525;
+    background-color: #fe9400;
+    cursor: pointer;           
+}
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    padding: 40px 10%;
+}
+
+.team-card {
+    text-align: center;
+    background: #272525;
+    padding: 20px;
+    border-radius: 10px;
+    opacity: 0.6;
+    color: #fe9400;
+}
+#expl {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #fe9400;
+    text-align: center;
+}
+.form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.5;
+    height: 500px;
+    width: 600px;
+    margin-bottom: auto;
+    margin-left: auto;
+    border-radius: 70px;
+}
+.form input {
+    background-color: #272525;
+    height: 35px;
+    margin-bottom: 80px;
+    border-radius: 15px;
+    color: #f9f9f9;
+    width: 500px;
+    border: #f9f9f9;
+}
+.form textarea {
+    background-color: #272525;
+    padding: 20px;
+    border-radius: 30px;
+    color: #f9f9f9;
+}
+.form input::placeholder {
+    color: #f9f9f9;
+    border: none;
+}
+.form input:focus {
+    outline: invert;
+}
+.form textarea::placeholder {
+    color: #f9f9f9;
+    border: none;
+    opacity: 0.6;
+}
+#sub {
+    width: 560px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    font-size: large;
+    color: #272525;
+    background: radial-gradient(circle, #ffea00 0%, #fe9400 100%);
+    border-radius: 10px;
+    border: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: pointer;
+}
+#searchDisplay {
+    display: flex;
+    flex-wrap: wrap;       
+    justify-content: center;
+    gap: 20px;             
+    padding: 20px;
+}
+.place {
+    background-color: white;
+    width: 350px;
+    border-radius: 10px;
+    overflow: hidden;      
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 15px;
+}
+.place img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;     
+}
+.place h3, .place p {
+    padding: 0 15px;       
+    color: #272525;
+}
